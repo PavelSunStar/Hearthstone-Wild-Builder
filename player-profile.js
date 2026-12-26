@@ -4,13 +4,6 @@ window.PUBLIC_PLAYER_SNAPSHOT = {
   "version": 1,
   "name": "Мой игрок",
   "updated": "2026-12-26",
-  "source": {
-    "category": "Общие (нейтральные)",
-    "pages": "217–287",
-    "photos": 71,
-    "visibleSlots": 567,
-    "complete": false
-  },
   "owned": [
     {
       "dbfId": 102983,
@@ -3467,6 +3460,1082 @@ window.PUBLIC_PLAYER_SNAPSHOT = {
       "count": 4,
       "classId": "NEUTRAL",
       "mana": 11
+    },
+    {
+      "dbfId": 113173,
+      "cardId": "SC_755",
+      "name": "Вызов пилонов",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 0
+    },
+    {
+      "dbfId": 467,
+      "cardId": "CS2_008",
+      "name": "Лунный огонь",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 0
+    },
+    {
+      "dbfId": 69550,
+      "cardId": "CORE_EX1_169",
+      "name": "Озарение",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 0
+    },
+    {
+      "dbfId": 127932,
+      "cardId": "JAIL_201",
+      "name": "Секретный ингредиент",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 0
+    },
+    {
+      "dbfId": 76289,
+      "cardId": "CORE_AT_037",
+      "name": "Живые корни",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 117655,
+      "cardId": "TLC_235",
+      "name": "Жизненный цикл",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 101976,
+      "cardId": "WW_818",
+      "name": "Кактусовый голем",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 110893,
+      "cardId": "GDB_852",
+      "name": "Каронитовое откровение",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 1050,
+      "cardId": "CS2_005",
+      "name": "Коготь",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 122966,
+      "cardId": "CATA_130",
+      "name": "Кристаллоспин-детеныш",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 97584,
+      "cardId": "TTN_950",
+      "name": "Лесные саженцы",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 104598,
+      "cardId": "TOY_803",
+      "name": "Нефритовая лавка",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 1,
+      "minimumCount": true
+    },
+    {
+      "dbfId": 115632,
+      "cardId": "FIR_908",
+      "name": "Обожженный хамелеон",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 127946,
+      "cardId": "JAIL_202",
+      "name": "Паучок",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 123472,
+      "cardId": "MEND_040",
+      "name": "Пепельный червь",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 103663,
+      "cardId": "GIFT_10",
+      "name": "Подарок Малфуриона",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 115876,
+      "cardId": "EDR_273",
+      "name": "Симбиоз",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 113109,
+      "cardId": "Core_LOE_115",
+      "name": "Статуя ворона",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 94204,
+      "cardId": "ETC_375",
+      "name": "Умиротворенный трубач",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 120746,
+      "cardId": "TIME_701",
+      "name": "Управление волнами",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 120393,
+      "cardId": "CORE_SW_439",
+      "name": "Энергичная белка",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 1
+    },
+    {
+      "dbfId": 110891,
+      "cardId": "GDB_851",
+      "name": "Астральный бластер",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 121150,
+      "cardId": "END_011",
+      "name": "Аура ускорения",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 104665,
+      "cardId": "TOY_851",
+      "name": "Бездонный ящик игрушек",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 123483,
+      "cardId": "MEND_044",
+      "name": "Безмятежная поляна",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 1124,
+      "cardId": "CS2_013",
+      "name": "Буйный рост",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 94210,
+      "cardId": "ETC_379",
+      "name": "Гармоничное настроение",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 76288,
+      "cardId": "CORE_EX1_154",
+      "name": "Гнев",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 100093,
+      "cardId": "TTN_955",
+      "name": "Дар Хранительницы жизни",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 126889,
+      "cardId": "CORE_TRL_240",
+      "name": "Дикая наездница",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 94249,
+      "cardId": "ETC_385",
+      "name": "Дискокот",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 122967,
+      "cardId": "CATA_131",
+      "name": "Древень Оскверненного леса",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 121064,
+      "cardId": "END_007",
+      "name": "Закрепление успеха",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 69511,
+      "cardId": "CORE_CS2_009",
+      "name": "Знак дикой природы",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 117648,
+      "cardId": "TLC_231",
+      "name": "История о Барнабусе",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 121460,
+      "cardId": "TIME_730",
+      "name": "Калдорай-культиватор",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 104596,
+      "cardId": "TOY_850",
+      "name": "Магический домик",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 110111,
+      "cardId": "GDB_103",
+      "name": "Маскировочное поле Ша'тар",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 110786,
+      "cardId": "WORK_024",
+      "name": "Медвежьи услуги",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 123023,
+      "cardId": "CATA_135",
+      "name": "Мшистые узы",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 126225,
+      "cardId": "JAIL_872",
+      "name": "Наездник на пауке",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 105795,
+      "cardId": "VAC_508",
+      "name": "Походный перекус",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 120748,
+      "cardId": "TIME_702",
+      "name": "Прилив и отлив",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 131177,
+      "cardId": "BE_801",
+      "name": "Расцветание",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 115080,
+      "cardId": "EDR_270",
+      "name": "Рог изобилия",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 69593,
+      "cardId": "CORE_EX1_160",
+      "name": "Сила дикой природы",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 131232,
+      "cardId": "BE_208",
+      "name": "Титанические размеры",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 126054,
+      "cardId": "JAIL_861",
+      "name": "Токсичная взятка",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 129170,
+      "cardId": "CORE_ULD_133",
+      "name": "Торговка кристаллами",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 126180,
+      "cardId": "JAIL_436",
+      "name": "Укус вдовы",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 98413,
+      "cardId": "JAM_027",
+      "name": "Фанат",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 113168,
+      "cardId": "SC_753",
+      "name": "Фотонная пушка",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 117650,
+      "cardId": "TLC_232",
+      "name": "Хищная стая",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 129837,
+      "cardId": "BE_851",
+      "name": "Хранительница долины",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 118490,
+      "cardId": "DINO_130",
+      "name": "Яйцо длинношеего",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 2
+    },
+    {
+      "dbfId": 129892,
+      "cardId": "BE_854",
+      "name": "Бесплотные искры",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 108617,
+      "cardId": "MIS_301",
+      "name": "Боб-переросток",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 101975,
+      "cardId": "WW_816",
+      "name": "Взлетаем!",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 122988,
+      "cardId": "CATA_138",
+      "name": "Дар леса",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 742,
+      "cardId": "CS2_011",
+      "name": "Дикий рев",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 129893,
+      "cardId": "BE_855",
+      "name": "Доисторический медведь",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 120208,
+      "cardId": "TIME_023",
+      "name": "Запасной план",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 69688,
+      "cardId": "CORE_OG_047",
+      "name": "Звериное неистовство",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 113733,
+      "cardId": "SC_783",
+      "name": "Излучатель Пустоты",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 123481,
+      "cardId": "MEND_043",
+      "name": "Камни главного корня",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 117657,
+      "cardId": "TLC_237",
+      "name": "Кладка небесного крикуна",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 107891,
+      "cardId": "VAC_949",
+      "name": "Новые высоты",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 3,
+      "minimumCount": true
+    },
+    {
+      "dbfId": 115630,
+      "cardId": "FIR_906",
+      "name": "Перегрев",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 108615,
+      "cardId": "MIS_300",
+      "name": "Плюшевый мишка",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 102426,
+      "cardId": "DEEP_026",
+      "name": "Подвеска земли",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 105891,
+      "cardId": "VAC_517",
+      "name": "Походный маршрут",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 101685,
+      "cardId": "YOG_403",
+      "name": "Почвозоль",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 114912,
+      "cardId": "EDR_847",
+      "name": "Преданная Сну ученица",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 64,
+      "cardId": "CS2_012",
+      "name": "Размах",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 110233,
+      "cardId": "GDB_108",
+      "name": "Реактор звездного света",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 126205,
+      "cardId": "JAIL_866",
+      "name": "Смертельный рецепт",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 117652,
+      "cardId": "TLC_233",
+      "name": "Смотрительница инкубатора",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 121106,
+      "cardId": "END_008",
+      "name": "Стойкий таракан",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 105892,
+      "cardId": "VAC_518",
+      "name": "Тортолланка-путница",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 102434,
+      "cardId": "DEEP_029",
+      "name": "Трогг-камнемет",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 130005,
+      "cardId": "CATA_EVENT_400",
+      "name": "Тюремная торговка",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 114914,
+      "cardId": "EDR_848",
+      "name": "Фотосинтез",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 773,
+      "cardId": "CS2_007",
+      "name": "Целебное касание",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 111009,
+      "cardId": "GDB_856",
+      "name": "Экзарх Отаар",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 3
+    },
+    {
+      "dbfId": 94225,
+      "cardId": "ETC_384",
+      "name": "Агрессивная реклама",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 110882,
+      "cardId": "WORK_050",
+      "name": "Буклет Ун'Горо",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 113164,
+      "cardId": "SC_751",
+      "name": "Врата искривления",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 123482,
+      "cardId": "MEND_045",
+      "name": "Дракон-сеятель",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4,
+      "minimumCount": true
+    },
+    {
+      "dbfId": 111355,
+      "cardId": "CORE_LOOT_309",
+      "name": "Зов чащобы",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 102427,
+      "cardId": "DEEP_027",
+      "name": "Мракокаменный страж",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 126243,
+      "cardId": "JAIL_875",
+      "name": "Посох коварства",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 101978,
+      "cardId": "WW_826",
+      "name": "Пустынная матрона",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 121107,
+      "cardId": "END_009",
+      "name": "Расщепленная реальность",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 104575,
+      "cardId": "TOY_800",
+      "name": "Сверкающий флакон",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 114584,
+      "cardId": "GDB_883",
+      "name": "Сигнал бедствия",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 113163,
+      "cardId": "SC_750",
+      "name": "Темпоральное ускорение",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 76287,
+      "cardId": "CORE_OG_044",
+      "name": "Фэндрал Олений Шлем",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 122971,
+      "cardId": "CATA_134",
+      "name": "Чащобный круг",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 101052,
+      "cardId": "WW_820",
+      "name": "Шипохвостый дракон",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 4
+    },
+    {
+      "dbfId": 129216,
+      "cardId": "CORE_ONY_018",
+      "name": "Бум-совух",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 117646,
+      "cardId": "TLC_230",
+      "name": "ДЕРЕВЬЯ!!!",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 94798,
+      "cardId": "JAM_028",
+      "name": "Древень крови",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 117037,
+      "cardId": "CORE_TSC_650",
+      "name": "Друзья-плавунцы",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 115809,
+      "cardId": "EDR_271",
+      "name": "Культиватор Рощи",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 119928,
+      "cardId": "TIME_211",
+      "name": "Леди Азшара",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 104615,
+      "cardId": "TOY_804",
+      "name": "Лесные чудеса",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 104618,
+      "cardId": "TOY_806",
+      "name": "Небесная мать Авиана",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 110889,
+      "cardId": "EDR_060",
+      "name": "Оберег земли",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 102423,
+      "cardId": "DEEP_025",
+      "name": "Отражения в осколках",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 5,
+      "minimumCount": true
+    },
+    {
+      "dbfId": 122970,
+      "cardId": "CATA_133",
+      "name": "Радужный летунчик",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 120749,
+      "cardId": "TIME_703",
+      "name": "Редкий дронт",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 105810,
+      "cardId": "VAC_511",
+      "name": "Спящий дракон",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 132663,
+      "cardId": "BE_EVENT_106",
+      "name": "Чародейская печать",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 5
+    },
+    {
+      "dbfId": 115873,
+      "cardId": "EDR_272",
+      "name": "Вечнозеленый олень",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 120499,
+      "cardId": "TIME_033",
+      "name": "Восстанавливающий друид",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 823,
+      "cardId": "EX1_173",
+      "name": "Звездный огонь",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 105546,
+      "cardId": "VAC_506",
+      "name": "Капитан круиза Лора",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 120762,
+      "cardId": "TIME_705",
+      "name": "Крона, хранитель эпох",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 108357,
+      "cardId": "CORE_SW_429",
+      "name": "Нарядные панцири",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 98382,
+      "cardId": "JAM_029",
+      "name": "Роковой совух",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 127409,
+      "cardId": "CORE_CATA_006",
+      "name": "Ульфар",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 6
+    },
+    {
+      "dbfId": 113171,
+      "cardId": "SC_754",
+      "name": "Артанис",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 7
+    },
+    {
+      "dbfId": 123493,
+      "cardId": "MEND_046",
+      "name": "Башана Рунический Тотем",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 7
+    },
+    {
+      "dbfId": 113735,
+      "cardId": "SC_763",
+      "name": "Бессмертный",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 7
+    },
+    {
+      "dbfId": 102432,
+      "cardId": "DEEP_028",
+      "name": "Кристальная друза",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 7
+    },
+    {
+      "dbfId": 129171,
+      "cardId": "CORE_RLK_657",
+      "name": "Подземный король",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 7
+    },
+    {
+      "dbfId": 107892,
+      "cardId": "VAC_950",
+      "name": "Скальный скалолаз",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 7
+    },
+    {
+      "dbfId": 107856,
+      "cardId": "VAC_948",
+      "name": "Водопой",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 8
+    },
+    {
+      "dbfId": 111005,
+      "cardId": "GDB_855",
+      "name": "Звездный пастбищник",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 8
+    },
+    {
+      "dbfId": 98265,
+      "cardId": "TTN_954",
+      "name": "Культивация",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 8
+    },
+    {
+      "dbfId": 105813,
+      "cardId": "VAC_907",
+      "name": "Сон под звездами",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 8
+    },
+    {
+      "dbfId": 205,
+      "cardId": "CS2_232",
+      "name": "Сторожевое древо",
+      "count": 4,
+      "classId": "DRUID",
+      "mana": 8
+    },
+    {
+      "dbfId": 97629,
+      "cardId": "TTN_940",
+      "name": "Фрейя, хранительница природы",
+      "count": 1,
+      "classId": "DRUID",
+      "mana": 8
+    },
+    {
+      "dbfId": 113174,
+      "cardId": "SC_756",
+      "name": "Авианосец",
+      "count": 2,
+      "classId": "DRUID",
+      "mana": 12
     }
   ],
   "complete": false,
@@ -3543,8 +4612,8 @@ window.PUBLIC_PLAYER_SNAPSHOT = {
       "id": "photo-10",
       "name": "Друид",
       "classId": "DRUID",
-      "shown": null,
-      "target": null
+      "shown": 40,
+      "target": 40
     },
     {
       "id": "photo-11",
@@ -3580,6 +4649,22 @@ window.PUBLIC_PLAYER_SNAPSHOT = {
       "classId": "MAGE",
       "shown": 34,
       "target": 40
+    }
+  ],
+  "sources": [
+    {
+      "category": "Общие (нейтральные)",
+      "pages": "217–287",
+      "photos": 71,
+      "visibleSlots": 567,
+      "complete": false
+    },
+    {
+      "category": "Друид",
+      "pages": "1–21",
+      "photos": 21,
+      "visibleSlots": 165,
+      "complete": false
     }
   ]
 };
